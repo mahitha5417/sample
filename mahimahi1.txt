@@ -1,0 +1,1 @@
+R programming, a language and environment for statistical computing and graphics, finds extensive applications across various domains, primarily driven by its robust statistical capabilities, powerful data visualization tools, and vast ecosystem of packages.

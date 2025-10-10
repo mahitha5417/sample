@@ -1,0 +1,2 @@
+What is the real world use of R?
+R is a tool used in data science, machine learning, and artificial intelligence (AI). It is also used in areas of finance, weather, research, social media, and healthcare. You are not limited to just an IT-focused career when you learn
